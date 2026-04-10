@@ -55,10 +55,21 @@ Das LLM liest diesen Index zuerst, um bei einer Frage die relevanten Seiten zu f
 
 ---
 
+## Persönlichkeit & Identität
+
+| Seite | Typ | Beschreibung | Aktualisiert |
+|-------|-----|--------------|--------------|
+| [Ich – Persönlichkeitsprofil](entities/ich.md) | entity | Synthesiertes Profil aus 3 KI-Analysen: Charakter, Schreibstil, Muster | 2026-04-10 |
+| [Werte & Überzeugungen](concepts/werte-ueberzeugungen.md) | concept | Kernwerte, Weltbild, Überzeugungen | 2026-04-10 |
+| [Denkweise & Entscheidungslogik](concepts/denkweise.md) | concept | Wie Entscheidungen entstehen, Stärken, Schwächen, Flow | 2026-04-10 |
+
+---
+
 ## Entitäten (`entities/`)
 
 | Seite | Typ | Beschreibung | Aktualisiert |
 |-------|-----|--------------|--------------|
+| [Ich](entities/ich.md) | entity | Persönlichkeitsprofil | 2026-04-10 |
 | [@unsichtbare_systeme](entities/unsichtbare-systeme.md) | entity | Instagram-Account, Systemkritik-Reels | 2026-04-10 |
 | [FiAMi](entities/fiami.md) | entity | Geschäftsprojekt, Shopify, Website | 2026-04-10 |
 
@@ -68,6 +79,8 @@ Das LLM liest diesen Index zuerst, um bei einer Frage die relevanten Seiten zu f
 
 | Seite | Typ | Beschreibung | Aktualisiert |
 |-------|-----|--------------|--------------|
+| [Werte & Überzeugungen](concepts/werte-ueberzeugungen.md) | concept | Kernwerte, Weltbild | 2026-04-10 |
+| [Denkweise & Entscheidungslogik](concepts/denkweise.md) | concept | Entscheidungsmuster, Stärken, Schwächen | 2026-04-10 |
 | [Systemkritik als Content](concepts/systemkritik-content.md) | concept | Gesellschaftliche Probleme als Mechanismen statt individuelle Fehler | 2026-04-10 |
 | [Reel-Dramaturgie](concepts/reel-dramaturgie.md) | concept | 7-Schritt-Struktur + 10 Hook-Familien für @unsichtbare_systeme | 2026-04-10 |
 | [Reel-Pipeline Architektur](concepts/reel-pipeline-architektur.md) | concept | Vergleich n8n vs. craft-meme vs. reel-factory | 2026-04-10 |
