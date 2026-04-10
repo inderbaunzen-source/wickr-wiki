@@ -1,0 +1,36 @@
+# Binaries & Media (groß, nicht versionieren)
+raw/assets/*.pdf
+raw/assets/*.docx
+raw/assets/*.xlsx
+raw/assets/*.pptx
+raw/assets/*.zip
+raw/assets/*.tar
+raw/assets/*.gz
+
+# Bilder (optional – auskommentieren wenn gewünscht)
+raw/assets/*.png
+raw/assets/*.jpg
+raw/assets/*.jpeg
+raw/assets/*.gif
+raw/assets/*.webp
+raw/assets/*.svg
+raw/assets/*.ico
+raw/assets/*.mp4
+raw/assets/*.mov
+
+# OS-Dateien
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
