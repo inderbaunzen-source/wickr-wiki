@@ -7,7 +7,6 @@ updated: 2026-04-10
 
 Katalog aller Wiki-Seiten nach Kategorie.
 Das LLM liest diesen Index zuerst, um bei einer Frage die relevanten Seiten zu finden.
-Wird bei jedem Ingest, Query-Result und Lint-Lauf aktualisiert.
 
 ---
 
@@ -18,22 +17,58 @@ Wird bei jedem Ingest, Query-Result und Lint-Lauf aktualisiert.
 | [Log](log.md) | log | Chronik aller Wiki-Aktionen | 2026-04-10 |
 | [Offene Fragen](offene-fragen.md) | meta | Ungeklärte Punkte und Datenlücken | 2026-04-10 |
 
-## Quellen (`sources/`)
+---
 
-*Noch keine Quellen ingested.*
+## Content & Social Media
 
-## Entitäten (`entities/`)
-
-*Noch keine Entitäten angelegt.*
-
-## Konzepte (`concepts/`)
-
-*Noch keine Konzeptseiten angelegt.*
-
-## Synthesen & Analysen
-
-*Noch keine Synthesen.*
+| Seite | Typ | Beschreibung | Aktualisiert |
+|-------|-----|--------------|--------------|
+| [@unsichtbare_systeme](sources/projekt-unsichtbare-systeme.md) | summary | Instagram-Account, systemkritische Reels über strukturelle gesellschaftliche Mechanismen | 2026-04-10 |
+| [Forschung @hiphop.161](sources/forschung-hiphop-161.md) | summary | Recherche zu linker politischer Aktivität im Deutschrap | 2026-04-10 |
 
 ---
 
-*Starte mit: `ingest: raw/<dateiname>`*
+## Automation & Pipelines
+
+| Seite | Typ | Beschreibung | Aktualisiert |
+|-------|-----|--------------|--------------|
+| [n8n Workflow v11](sources/automation-n8n-v11.md) | summary | Cloud-Automation via n8n, täglich 1 Reel für @unsichtbare_systeme | 2026-04-10 |
+| [craft-meme-pipeline](sources/automation-craft-meme-pipeline.md) | summary | Lokales TypeScript/Remotion-Tool für Video-Generierung | 2026-04-10 |
+| [reel-factory lokal](sources/automation-reel-factory-lokal.md) | summary | Lokale Python-Pipeline (Groq, Chatterbox, Pexels, Remotion) | 2026-04-10 |
+
+---
+
+## Business & Web
+
+| Seite | Typ | Beschreibung | Aktualisiert |
+|-------|-----|--------------|--------------|
+| [FiAMi](sources/projekt-fiami.md) | summary | Shopify-Theme, Website, Gesellschaftervertrag, 161-Shop | 2026-04-10 |
+| [Friseur Website](sources/projekt-friseur-website.md) | summary | One-Pager Prototyp Friseursalon, Vanilla HTML/CSS/JS | 2026-04-10 |
+
+---
+
+## Persönlich & Gesundheit
+
+| Seite | Typ | Beschreibung | Aktualisiert |
+|-------|-----|--------------|--------------|
+| [ADHS](sources/thema-adhs.md) | summary | Diagnose-Framework, Dopaminmodell, ADHS vs. Aufmerksamkeitserosion | 2026-04-10 |
+
+---
+
+## Entitäten (`entities/`)
+
+| Seite | Typ | Beschreibung | Aktualisiert |
+|-------|-----|--------------|--------------|
+| [@unsichtbare_systeme](entities/unsichtbare-systeme.md) | entity | Instagram-Account, Systemkritik-Reels | 2026-04-10 |
+| [FiAMi](entities/fiami.md) | entity | Geschäftsprojekt, Shopify, Website | 2026-04-10 |
+
+---
+
+## Konzepte (`concepts/`)
+
+| Seite | Typ | Beschreibung | Aktualisiert |
+|-------|-----|--------------|--------------|
+| [Systemkritik als Content](concepts/systemkritik-content.md) | concept | Gesellschaftliche Probleme als Mechanismen statt individuelle Fehler | 2026-04-10 |
+| [Reel-Dramaturgie](concepts/reel-dramaturgie.md) | concept | 7-Schritt-Struktur + 10 Hook-Familien für @unsichtbare_systeme | 2026-04-10 |
+| [Reel-Pipeline Architektur](concepts/reel-pipeline-architektur.md) | concept | Vergleich n8n vs. craft-meme vs. reel-factory | 2026-04-10 |
+| [Aufmerksamkeit & Dopamin](concepts/aufmerksamkeit-dopamin.md) | concept | ADHS, Plattformsystem, Dopaminmodell – verbindendes Thema | 2026-04-10 |
